@@ -5,12 +5,48 @@
     
 }
 
+.principal
+{
+    margin-left: 10%;
+}
+
+
 body
 {
-    background-color: white;
+    background-color:#F4F3F0;
     
+}
+
+body h1,h2,h3,h4 {
+    font-family: Rockwell;
+}
+
+body p {
+    font-family: Arial, Helvetica, sans-serif ;
 }
 
 h1 {
     color: black;
+}
+
+.card {
+    border: none;
+    color: black;
+    background-color: white;
+    border-radius: 0px;
+}
+
+.card-numero {
+  color: #D4D4D8;     
+  font-size: 13px;    
+  font-weight: 500;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orange;
 }
