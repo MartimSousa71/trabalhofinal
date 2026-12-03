@@ -50,3 +50,12 @@ a {
 a:hover {
     color: orange;
 }
+
+.textodireita {
+  color: #D4D4D8;      
+   
+  text-align: right;
+  margin-right: 30px;
+  
+    
+}
